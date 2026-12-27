@@ -96,7 +96,7 @@ export function Hero({ onSelectVideoCategory }: HeroProps) {
   return (
     <section
       id="top"
-      className="relative overflow-hidden bg-[#F6F8FC] pt-36 pb-16 sm:pt-40 sm:pb-24 lg:pt-44 lg:pb-28"
+      className="relative overflow-hidden bg-[#F6F8FC] pt-32 pb-16 sm:pt-36 sm:pb-24 lg:pt-44 lg:pb-28"
     >
       {/* Ambient soft background blobs in official Pensioen Logica brand hues */}
       <div
@@ -113,9 +113,9 @@ export function Hero({ onSelectVideoCategory }: HeroProps) {
       />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
-          {/* Left column: copy & CTA */}
-          <div className="lg:col-span-6">
+        <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
+          {/* Left column on desktop (second on mobile): copy & CTA */}
+          <div className="order-2 lg:order-1 lg:col-span-6">
             <div className="inline-flex items-center gap-2 rounded-lg border border-[#01245A]/15 bg-white px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#01245A] shadow-xs">
               <span
                 className="inline-block h-2.5 w-2.5 rounded-full bg-[#F8CE31] ring-1 ring-[#01245A]/20"
@@ -175,8 +175,8 @@ export function Hero({ onSelectVideoCategory }: HeroProps) {
             </div>
           </div>
 
-          {/* Right column: photo fade slideshow + clickable stat tiles */}
-          <div className="lg:col-span-6">
+          {/* Right column on desktop (first on mobile): photo fade slideshow + clickable stat tiles */}
+          <div className="order-1 lg:order-2 lg:col-span-6">
             <div className="relative mx-auto max-w-xl">
               <div
                 className="absolute -inset-2 rounded-xl bg-gradient-to-br from-[#01245A] via-[#01326D] to-[#F8CE31]/65 opacity-18 blur-lg"
